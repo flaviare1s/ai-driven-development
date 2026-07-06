@@ -1,1 +1,1 @@
-# Curso de AI Driven Development - Cod3rs
+# Curso de AI Driven Development - Cod3r
